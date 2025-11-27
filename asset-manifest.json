@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/lab7-for-FE/static/css/main.9aa70055.css",
+    "main.js": "/lab7-for-FE/static/js/main.3f1168de.js",
+    "static/media/lviv.jpg": "/lab7-for-FE/static/media/lviv.380a6a73640b9da80d91.jpg",
+    "static/media/laptop.jpg": "/lab7-for-FE/static/media/laptop.1b79cf185a1f8321f1f9.jpg",
+    "static/media/phone.webp": "/lab7-for-FE/static/media/phone.cf11b588985a30b1155e.webp",
+    "static/media/headphones.webp": "/lab7-for-FE/static/media/headphones.131b6698664740f4a3a6.webp",
+    "static/media/camera.jpg": "/lab7-for-FE/static/media/camera.924be7b164c6461a4e90.jpg",
+    "static/media/keyboard.jpg": "/lab7-for-FE/static/media/keyboard.acd748f34bd1e6f20b76.jpg",
+    "static/media/mouse.webp": "/lab7-for-FE/static/media/mouse.ae0e12f4649b0c301dcf.webp",
+    "index.html": "/lab7-for-FE/index.html",
+    "main.9aa70055.css.map": "/lab7-for-FE/static/css/main.9aa70055.css.map",
+    "main.3f1168de.js.map": "/lab7-for-FE/static/js/main.3f1168de.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9aa70055.css",
+    "static/js/main.3f1168de.js"
+  ]
+}
